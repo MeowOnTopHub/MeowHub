@@ -320,8 +320,26 @@
   <p class="subtitle">Select a game to get the script — copy with one click, paste into your executor.</p>
 
   <div class="grid">
-<div class="card mm2" onclick="openModal('bloxfruit')"><div class="card-thumb-wrap"><img src="https://tr.rbxcdn.com/180DAY-65f8caa6b19f89964141f27c1e3b7fa0/768/432/Image/Webp/noFilter" alt="Blox Fruits"></div><div class="card-body"><span class="card-tag">Adventure</span><div class="card-title">Blox Fruits</div><p class="card-desc">Meow Script • Powerful, clean UI and frequently updated.</p><button class="card-btn">Get Script</button></div></div>
-</div></div>
+    <div class="card mm2" onclick="openModal('bloxfruit')">
+      <div class="card-thumb-wrap"><img src="https://tr.rbxcdn.com/180DAY-65f8caa6b19f89964141f27c1e3b7fa0/768/432/Image/Webp/noFilter" alt="Blox Fruits"></div>
+      <div class="card-body">
+        <span class="card-tag">Adventure</span>
+        <div class="card-title">Blox Fruits</div>
+        <p class="card-desc">Meow Script • Powerful, clean UI and frequently updated.</p>
+        <button class="card-btn">Get Script</button>
+      </div>
+    </div>
+
+    <div class="card sab" onclick="openModal('animeadventure')">
+      <div class="card-thumb-wrap"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTsC3wmAMXaUP3TO13Eal6i_j3DukJrMLPCBhi9QW44Q&s=10" alt="Anime Adventure"></div>
+      <div class="card-body">
+        <span class="card-tag">Tower Defense</span>
+        <div class="card-title">Anime Adventure</div>
+        <p class="card-desc">Meow Script • Powerful, clean UI and frequently updated.</p>
+        <button class="card-btn">Get Script</button>
+      </div>
+    </div>
+  </div>
 
   <div class="footer">Made by Meow Script &nbsp;·&nbsp; Paste into your executor and hit Execute</div>
 </div>
@@ -382,7 +400,16 @@
   drawStars();
 
   const scripts = {
-bloxfruit:{title:"🐱 Meow Script | Blox Fruits",img:"https://tr.rbxcdn.com/180DAY-65f8caa6b19f89964141f27c1e3b7fa0/768/432/Image/Webp/noFilter",code:'loadstring(game:HttpGet("https://raw.githubusercontent.com/MeowOnTopHub/MeowHub/refs/heads/main/loader.luau"))()'}
+    bloxfruit: {
+      title: "🐱 Meow Script | Blox Fruits",
+      img: "https://tr.rbxcdn.com/180DAY-65f8caa6b19f89964141f27c1e3b7fa0/768/432/Image/Webp/noFilter",
+      code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/MeowOnTopHub/MeowHub/refs/heads/main/loader.luau"))()'
+    },
+    animeadventure: {
+      title: "🐱 Meow Script | Anime Adventure",
+      img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTsC3wmAMXaUP3TO13Eal6i_j3DukJrMLPCBhi9QW44Q&s=10",
+      code: 'loadstring(game:HttpGet("https://raw.githubusercontent.com/MeowOnTopHub/Aadventure/refs/heads/main/loader.lua"))()'
+    }
   };
 
   let copyTimer = null;
